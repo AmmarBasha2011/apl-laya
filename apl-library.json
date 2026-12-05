@@ -1,0 +1,20 @@
+{
+  "name": "laya",
+  "package": "laya",
+  "version": "1.0.0",
+  "title": "مكتبة laya — مكتبة laya للغة APL للغة APL",
+  "description": "مكتبة laya للغة APL. كلمات عربية للغة APL تلف حزمة laya.",
+  "entry": "laya_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "laya"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "laya"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-laya"
+}
