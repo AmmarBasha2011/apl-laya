@@ -3,7 +3,7 @@
  "package": "laya",
  "version": "1.0.0",
  "title": "مكتبة laya للغة APL",
- "description": "مكتبة laya للغة APL. كلمات عربية للغة APL تلف حزمة laya.",
+ "description": "محرّك قرارات سريع باحتمالات معايرة بأسماء عربية: تسريع الوكيل وتنبّؤه.",
  "entry": "laya_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
